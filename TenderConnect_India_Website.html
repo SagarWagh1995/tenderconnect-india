@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b46">
+<title>TenderConnect India | Discover Government Tenders</title>
+<style>
+:root{--navy:#102b46;--blue:#1769aa;--cyan:#dff3ff;--ink:#172b3d;--muted:#66788a;--line:#e4ebf1;--bg:#f4f7fa;--green:#13845b}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:#fff;padding:15px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.3px}.logo{width:38px;height:38px;border-radius:11px;background:#d9f1ff;color:var(--navy);display:grid;place-items:center;font-size:21px}.navlinks{display:flex;gap:18px;align-items:center;font-size:13px}.navlinks a{text-decoration:none;color:#dce9f4}.navbtn{background:#fff;color:var(--navy)!important;padding:9px 13px;border-radius:9px;font-weight:700}
+.hero{background:linear-gradient(120deg,#102b46,#174e78);color:white;padding:54px 0 45px}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}.eyebrow{color:#9bdcff;font-size:12px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.07;margin:12px 0}.hero p{color:#d4e5f2;line-height:1.65;max-width:620px;margin:0 0 22px}.searchbar{display:flex;background:white;padding:6px;border-radius:13px;max-width:670px;gap:6px}.searchbar input{flex:1;min-width:0;border:0;padding:12px;font-size:15px;outline:none}.btn{border:0;border-radius:10px;padding:12px 17px;background:var(--blue);color:white;font-weight:750;cursor:pointer}.btn:hover{filter:brightness(.95)}.btn-light{background:#e8f5fc;color:#124b76}.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:18px;padding:20px}.hero-card strong{font-size:14px}.hero-card p{font-size:13px;margin:8px 0 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}.stat{background:#ffffff12;border-radius:12px;padding:12px}.stat b{display:block;font-size:20px}.stat span{font-size:11px;color:#d3e5f1}
+main{padding:28px 0 60px}.notice{background:#fff8e8;border:1px solid #f2dfb4;color:#74551b;padding:12px 14px;border-radius:11px;font-size:12px;line-height:1.5;margin-bottom:23px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:20px 0 15px}.section-head h2{font-size:23px;margin:0}.section-head p{color:var(--muted);font-size:13px;margin:5px 0 0}.filters{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr auto;gap:9px;background:white;border:1px solid var(--line);border-radius:14px;padding:13px;margin-bottom:16px}.field label{display:block;font-size:11px;color:var(--muted);font-weight:700;margin:0 0 6px}.field input,.field select,.admin-form input,.admin-form select,.admin-form textarea{width:100%;border:1px solid #dce5ec;border-radius:9px;padding:10px;font:inherit;font-size:13px;background:white;color:var(--ink);min-width:0}.filter-actions{display:flex;align-items:end}.tender-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.tender{background:white;border:1px solid var(--line);border-radius:14px;padding:17px;display:flex;flex-direction:column;gap:11px}.tender-top{display:flex;justify-content:space-between;gap:10px;align-items:start}.tag{display:inline-block;background:#eaf4fb;color:#185783;padding:5px 8px;border-radius:20px;font-size:10px;font-weight:800}.demo{background:#fff1d9;color:#87580c}.tender h3{font-size:16px;line-height:1.35;margin:8px 0 0}.meta{display:grid;grid-template-columns:1fr 1fr;gap:9px;color:var(--muted);font-size:12px}.meta b{display:block;color:var(--ink);font-size:12px;margin-top:3px}.tender-foot{border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}.deadline{font-size:11px;color:var(--muted)}.tender-foot a{font-size:12px;color:var(--blue);font-weight:800;text-decoration:none}.empty{grid-column:1/-1;text-align:center;background:white;border:1px dashed #cbd8e2;padding:35px;border-radius:14px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 32px}.info{background:white;border:1px solid var(--line);padding:17px;border-radius:13px}.info .ico{font-size:22px}.info h3{font-size:14px;margin:9px 0 5px}.info p{font-size:12px;color:var(--muted);line-height:1.5;margin:0}
+.portals{display:flex;flex-wrap:wrap;gap:10px}.portals a{background:white;border:1px solid var(--line);border-radius:10px;padding:11px 14px;text-decoration:none;font-size:12px;font-weight:750;color:var(--blue)}
+.admin{margin-top:28px;background:white;border:1px solid var(--line);border-radius:15px;padding:19px}.admin summary{cursor:pointer;font-weight:800}.admin-note{font-size:12px;color:var(--muted);line-height:1.5}.admin-form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.admin-form .wide{grid-column:1/-1}.admin-form textarea{min-height:70px}.admin-actions{display:flex;gap:9px;flex-wrap:wrap}.small{font-size:11px;color:var(--muted)}
+footer{background:#0c2238;color:#d7e5f0;padding:26px 0;font-size:12px}.footerrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footerlinks{display:flex;gap:14px;flex-wrap:wrap}.footerlinks a{color:#d7e5f0;text-decoration:none}
+@media(max-width:760px){.navlinks a:not(.navbtn){display:none}.hero{padding:39px 0 32px}.hero-grid{grid-template-columns:1fr}.hero-card{display:none}.filters{grid-template-columns:1fr 1fr}.filters .field:first-child{grid-column:1/-1}.filter-actions{grid-column:1/-1}.filter-actions .btn{width:100%}.tender-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.admin-form{grid-template-columns:1fr}.admin-form .wide{grid-column:auto}.stats{max-width:440px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand"><div class="logo">⚖</div><span>TenderConnect <span style="color:#8bd6ff">India</span></span></div>
+  <nav class="navlinks"><a href="#tenders">Explore Tenders</a><a href="#how">How it works</a><a href="#sources">Official Portals</a><a class="navbtn" href="#admin">Admin</a></nav>
+</div></header>
+<section class="hero"><div class="wrap hero-grid">
+  <div><div class="eyebrow">India-wide tender discovery</div><h1>Find the right tender.<br><span style="color:#91d8ff">Move business forward.</span></h1>
+  <p>Search government tender opportunities by keyword, state and category. Review key dates and continue to the original official portal to verify and participate.</p>
+  <div class="searchbar"><input id="heroSearch" placeholder="Try: road construction, security, computers..." aria-label="Search tenders"><button class="btn" onclick="runHeroSearch()">Search</button></div>
+  <div class="stats"><div class="stat"><b>All India</b><span>Discovery focus</span></div><div class="stat"><b>3 portals</b><span>Initial source list</span></div><div class="stat"><b>Free</b><span>Basic search concept</span></div></div></div>
+  <div class="hero-card"><strong>Built for contractors, MSMEs & suppliers</strong><p>Find opportunities, compare deadlines and open the source notice. TenderConnect is an independent discovery platform, not a government website.</p></div>
+</div></section>
+<main class="wrap">
+  <div class="notice"><b>Prototype data notice:</b> Any sample tender records shown on this page are illustrative only and are not live opportunities. Always verify tender status, documents, eligibility, fees and deadlines on the official portal before acting. TenderConnect India is not affiliated with any government department.</div>
+  <section id="tenders">
+    <div class="section-head"><div><h2>Explore tender opportunities</h2><p>Search and narrow down opportunities that match your business.</p></div><span class="small" id="resultCount">0 listings</span></div>
+    <div class="filters">
+      <div class="field"><label for="q">KEYWORD</label><input id="q" placeholder="Tender title, department, ID..." oninput="renderTenders()"></div>
+      <div class="field"><label for="state">STATE</label><select id="state" onchange="renderTenders()"><option value="">All states</option><option>Maharashtra</option><option>Delhi</option><option>Karnataka</option><option>Gujarat</option><option>All India</option></select></div>
+      <div class="field"><label for="category">CATEGORY</label><select id="category" onchange="renderTenders()"><option value="">All categories</option><option>Works</option><option>Goods</option><option>Services</option><option>IT</option></select></div>
+      <div class="field"><label for="sort">SORT BY</label><select id="sort" onchange="renderTenders()"><option value="new">Recently added</option><option value="deadline">Closing date</option><option value="title">Tender title</option></select></div>
+      <div class="filter-actions"><button class="btn btn-light" onclick="resetFilters()">Reset filters</button></div>
+    </div>
+    <div class="tender-grid" id="tenderGrid"></div>
+  </section>
+  <section id="how"><div class="section-head"><div><h2>How TenderConnect works</h2><p>A simple path from discovery to the official tender notice.</p></div></div>
+    <div class="cards">
+      <div class="info"><div class="ico">🔎</div><h3>1. Discover</h3><p>Search by state, category, department or keywords relevant to your business.</p></div>
+      <div class="info"><div class="ico">🗂️</div><h3>2. Review</h3><p>Check the summary, tender reference, important dates and source information.</p></div>
+      <div class="info"><div class="ico">↗️</div><h3>3. Verify officially</h3><p>Open the original government portal for the authoritative notice and bid process.</p></div>
+    </div>
+  </section>
+  <section id="sources"><div class="section-head"><div><h2>Official tender portals</h2><p>Use these government portals to verify notices and participate in bidding.</p></div></div>
+    <div class="portals">
+      <a href="https://eprocure.gov.in/eprocure/app" target="_blank" rel="noopener">Central Public Procurement Portal ↗</a>
+      <a href="https://gem.gov.in/" target="_blank" rel="noopener">Government e-Marketplace ↗</a>
+      <a href="https://mahatenders.gov.in/nicgep/app" target="_blank" rel="noopener">Maharashtra eTender ↗</a>
+    </div>
+  </section>
+  <details class="admin" id="admin">
+    <summary>Admin workspace – add a tender (local prototype)</summary>
+    <p class="admin-note">This prototype form saves records only in this browser on this device. It is not a secure online admin system and does not publish data to other users. Do not enter confidential information.</p>
+    <form class="admin-form" id="adminForm">
+      <div class="field"><label>TENDER TITLE *</label><input id="aTitle" required placeholder="Enter tender title"></div>
+      <div class="field"><label>TENDER ID / REFERENCE *</label><input id="aId" required placeholder="Official tender reference"></div>
+      <div class="field"><label>DEPARTMENT</label><input id="aDept" placeholder="Department / organisation"></div>
+      <div class="field"><label>STATE</label><select id="aState"><option>Maharashtra</option><option>Delhi</option><option>Karnataka</option><option>Gujarat</option><option>All India</option></select></div>
+      <div class="field"><label>CATEGORY</label><select id="aCategory"><option>Works</option><option>Goods</option><option>Services</option><option>IT</option></select></div>
+      <div class="field"><label>CLOSING DATE</label><input id="aDate" type="date"></div>
+      <div class="field wide"><label>OFFICIAL TENDER URL *</label><input id="aUrl" type="url" required placeholder="https://..."></div>
+      <div class="admin-actions wide"><button class="btn" type="submit">Add tender to this device</button><button class="btn btn-light" type="button" onclick="exportCSV()">Export CSV</button></div>
+    </form>
+    <p class="small">For a real launch, this workspace must be replaced with secure authentication, server-side validation and a shared database.</p>
+  </details>
+</main>
+<footer><div class="wrap footerrow"><div><b>TenderConnect India</b><br><span>Independent tender discovery platform – prototype</span></div><div class="footerlinks"><a href="#tenders">Explore</a><a href="#sources">Official Portals</a><a href="#admin">Admin</a></div><div>© <span id="year"></span> TenderConnect India</div></div></footer>
+<script>
+const demoTenders = [
+ {title:"Illustrative road resurfacing and repair works",id:"DEMO-MH-001",dept:"Sample Public Works Department",state:"Maharashtra",category:"Works",date:"2027-01-15",url:"https://mahatenders.gov.in/nicgep/app",demo:true,added:1},
+ {title:"Illustrative supply of computers and peripherals",id:"DEMO-IT-002",dept:"Sample Education Department",state:"All India",category:"IT",date:"2027-01-20",url:"https://eprocure.gov.in/eprocure/app",demo:true,added:2},
+ {title:"Illustrative housekeeping services",id:"DEMO-SV-003",dept:"Sample Municipal Corporation",state:"Maharashtra",category:"Services",date:"2027-01-22",url:"https://mahatenders.gov.in/nicgep/app",demo:true,added:3},
+ {title:"Illustrative office furniture supply",id:"DEMO-GD-004",dept:"Sample Government Office",state:"Delhi",category:"Goods",date:"2027-02-02",url:"https://eprocure.gov.in/eprocure/app",demo:true,added:4}
+];
+const STORE="tci_local_tenders_v1";
+function getCustom(){try{return JSON.parse(localStorage.getItem(STORE)||"[]")}catch(e){return[]}}
+function allTenders(){return [...getCustom(),...demoTenders]}
+function safe(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function renderTenders(){
+ const q=document.getElementById("q").value.toLowerCase().trim(), st=document.getElementById("state").value, cat=document.getElementById("category").value, sort=document.getElementById("sort").value;
+ let rows=allTenders().filter(t=>(!q||[t.title,t.id,t.dept,t.state,t.category].join(" ").toLowerCase().includes(q))&&(!st||t.state===st||t.state==="All India")&&(!cat||t.category===cat));
+ rows.sort((a,b)=>sort==="deadline"?(a.date||"9999").localeCompare(b.date||"9999"):sort==="title"?a.title.localeCompare(b.title):(b.added||0)-(a.added||0));
+ document.getElementById("resultCount").textContent=rows.length+" listings";
+ const grid=document.getElementById("tenderGrid");
+ if(!rows.length){grid.innerHTML='<div class="empty">No matching tenders found. Try changing your search or filters.</div>';return}
+ grid.innerHTML=rows.map(t=>`<article class="tender"><div class="tender-top"><span class="tag">${safe(t.category)}</span><span class="tag ${t.demo?'demo':''}">${t.demo?'Illustrative demo':'Admin added'}</span></div><div><h3>${safe(t.title)}</h3><div class="small" style="margin-top:6px">${safe(t.id)}</div></div><div class="meta"><div>Department<b>${safe(t.dept||"Not specified")}</b></div><div>State<b>${safe(t.state)}</b></div><div>Closing date<b>${t.date?safe(t.date):"Check official notice"}</b></div><div>Source<b>Official portal link</b></div></div><div class="tender-foot"><span class="deadline">Verify all details before bidding</span><a href="${safe(t.url)}" target="_blank" rel="noopener">Open official portal ↗</a></div></article>`).join("");
+}
+function runHeroSearch(){document.getElementById("q").value=document.getElementById("heroSearch").value;document.getElementById("tenders").scrollIntoView({behavior:"smooth"});renderTenders()}
+function resetFilters(){["q","state","category"].forEach(id=>document.getElementById(id).value="");document.getElementById("sort").value="new";renderTenders()}
+document.getElementById("adminForm").addEventListener("submit",e=>{
+ e.preventDefault();const url=document.getElementById("aUrl").value.trim();
+ try{const u=new URL(url);if(!["http:","https:"].includes(u.protocol))throw Error()}catch(_){alert("Please enter a valid official http/https URL.");return}
+ const rows=getCustom();rows.unshift({title:document.getElementById("aTitle").value.trim(),id:document.getElementById("aId").value.trim(),dept:document.getElementById("aDept").value.trim(),state:document.getElementById("aState").value,category:document.getElementById("aCategory").value,date:document.getElementById("aDate").value,url,demo:false,added:Date.now()});
+ localStorage.setItem(STORE,JSON.stringify(rows));e.target.reset();renderTenders();alert("Tender saved on this device only.");
+});
+function exportCSV(){const rows=allTenders();const header=["Title","Tender ID","Department","State","Category","Closing Date","Official URL","Demo"];const csv=[header,...rows.map(t=>[t.title,t.id,t.dept,t.state,t.category,t.date,t.url,t.demo?"Yes":"No"])].map(r=>r.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(",")).join("\n");const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="tenderconnect-india-listings.csv";a.click();URL.revokeObjectURL(a.href)}
+document.getElementById("year").textContent=new Date().getFullYear();renderTenders();
+</script>
+</body></html>
